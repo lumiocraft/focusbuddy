@@ -1,5 +1,7 @@
 # Lumio Focus Buddy
 
+[![CI](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lumiocraft/lumio-focusbuddy)](https://github.com/lumiocraft/lumio-focusbuddy/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A tiny companion for study sprints. A tomato timer, a happy break, a sip of water, a stretch. Eight hand-drawn buddies keep you company without turning your desktop into a dashboard.
 
 ![A scripted preview of Focus Buddy](assets/demo.gif)
@@ -61,4 +63,4 @@ go run . --export-sheet buddies.png
 
 ## License
 
-MIT. Code and art are original to the Lumio toy collection. Dependencies: `golang.org/x/sys` and `golang.org/x/image`, BSD-style licenses, see [NOTICE](NOTICE). Nothing is copied from another desktop pet project. Contributions and bug reports are welcome.
+MIT. Code and art are original to the Lumio toy collection. Dependencies: `golang.org/x/sys` and `golang.org/x/image`, BSD-style licenses, see [NOTICE](NOTICE.md). Nothing is copied from another desktop pet project. Contributions and bug reports are welcome.
