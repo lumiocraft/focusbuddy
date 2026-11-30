@@ -1,2 +1,64 @@
-# lumio-focusbuddy
-Tiny study-sprint buddy for Windows: tomato timer, breaks, water and stretch nudges. Original art, offline, MIT.
+# Lumio Focus Buddy
+
+A tiny companion for study sprints. A tomato timer, a happy break, a sip of water, a stretch. Eight hand-drawn buddies keep you company without turning your desktop into a dashboard.
+
+![A scripted preview of Focus Buddy](assets/demo.gif)
+
+## Windows, portable and free
+
+Download the ZIP for your computer from **Releases**, extract it and run `lumio-focusbuddy.exe`. Choose `amd64` for most Windows PCs, or `arm64` for Windows on ARM. No installer, subscription, login or internet connection is needed.
+
+The app is unsigned. Windows SmartScreen may warn about it. Only run software whose source and download you trust. Not listed in an app store.
+
+## How it works
+
+- Click the buddy to start your first 25-minute focus sprint. Later clicks pet it.
+- A tomato and timer mean focus. A coffee cup means break. Four completed sprints lead to a 15-minute long break.
+- A water drop means a water reminder; a stick figure means a stretch. Click to acknowledge. If both are due, water comes first. The tray menu can acknowledge either one separately.
+- Drag the buddy to move it. Right-click it or the tray icon for all controls.
+- Choose 25/5, 50/10, 15/3, 40/8, or a 1/1 test timer. Pause, skip or reset any time. Skipping a sprint does not count as completing it.
+- Water: off, 20, 30, 45, 60 or 90 minutes. Stretch: off, 30, 45, 60 or 90 minutes. These are optional personal reminders, not health advice.
+- Pick a cat, bunny, panda, robot, ghost, penguin, frog or axolotl. Four sizes, optional click-through, optional startup, and automatic hiding over fullscreen apps.
+- Optional auto-next starts the next phase immediately. Turn it off to pause at each phase boundary.
+- Timer phase changes and reminders use tray balloons, with optional system sounds. Windows notification settings may suppress them. Due reminders stay visible on the buddy.
+
+![All eight buddies and the focus, break, water and stretch states](assets/buddies.png)
+
+## What saves, and what does not
+
+Appearance, settings, position, and today's completed-sprint/water/stretch counts save to `%AppData%\Lumio\FocusBuddy\config.json`. Daily counts roll over on the local calendar date. A timer itself is not saved: quitting or restarting returns to idle. While running, focus/break time and reminders do **not** advance through computer sleep. No backlog of catch-up alerts.
+
+The app only adds a Windows Run entry if you enable **Start with Windows**. To remove it, turn that option off before deleting the app. Delete the config folder to clear saved settings.
+
+## Privacy and technical notes
+
+Local only. No analytics, microphone, screen capture, typing hook, account, cloud sync or network calls. Fullscreen hiding uses the Windows user-notification state (fullscreen presentation or game). This is a practical heuristic, not game detection. Click-through lets mouse clicks pass through the pet; use the tray to turn it off again.
+
+Go, Win32, original vector art. No Electron, Python runtime, cgo or ML model. The render rate drops when the buddy is still or hidden. This is not a medical tool, a notification guarantee, or a task blocker.
+
+## Build and test
+
+Go 1.26.6+:
+
+```sh
+go test ./...
+go vet ./...
+GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -H=windowsgui" -o lumio-focusbuddy.exe .
+```
+
+`./build.sh` or `./build.ps1` makes a portable release ZIP. The release workflow builds amd64 and arm64 ZIPs plus SHA256 checksums.
+
+Preview art without Windows:
+
+```sh
+go run . --export-gif demo.gif
+go run . --export-sheet buddies.png
+```
+
+`lumio-focusbuddy.exe --selftest` automatically opens a window, exercises timer transitions, a water acknowledgment and all buddy renders, then exits. Unit tests cover phase transitions, pause/reset, long breaks, skips, reminders and non-empty renders. CI runs vet, tests and the window selftest on `windows-latest`.
+
+**Testing limits:** cross-builds and scripted previews are not a substitute for a real user's PC. Multi-monitor scaling, fullscreen interactions, startup behavior, sleep, and notification policy still need manual Windows testing. No claim of measured CPU/RAM or clinical benefit.
+
+## License
+
+MIT. Code and art are original to the Lumio toy collection. Dependencies: `golang.org/x/sys` and `golang.org/x/image`, BSD-style licenses, see [NOTICE](NOTICE). Nothing is copied from another desktop pet project. Contributions and bug reports are welcome.
