@@ -4,7 +4,7 @@ package main
 import (
 	"flag"
 	"fmt"
-	"github.com/botyoiu852/lumio-focusbuddy/internal/buddy"
+	"github.com/lumiocraft/lumio-focusbuddy/internal/buddy"
 	"image"
 	"image/color"
 	"image/draw"

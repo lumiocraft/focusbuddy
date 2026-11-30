@@ -1,4 +1,4 @@
-module github.com/botyoiu852/lumio-focusbuddy
+module github.com/lumiocraft/lumio-focusbuddy
 
 go 1.26.6
 

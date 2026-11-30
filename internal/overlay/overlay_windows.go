@@ -20,7 +20,7 @@ import (
 	"golang.org/x/sys/windows"
 	"golang.org/x/sys/windows/registry"
 
-	"github.com/botyoiu852/lumio-focusbuddy/internal/buddy"
+	"github.com/lumiocraft/lumio-focusbuddy/internal/buddy"
 )
 
 var (
@@ -129,7 +129,7 @@ const (
 	timerID    = 1
 	runKeyPath = `Software\Microsoft\Windows\CurrentVersion\Run`
 	runValue   = "LumioFocusBuddy"
-	repoURL    = "https://github.com/botyoiu852/lumio-focusbuddy"
+	repoURL    = "https://github.com/lumiocraft/lumio-focusbuddy"
 )
 
 var hwndTopmost = ^uintptr(0) // HWND_TOPMOST (-1)
