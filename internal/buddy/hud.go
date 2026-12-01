@@ -44,9 +44,9 @@ func (r *Renderer) digit(x, y, w, h float64, d int, c color.RGBA) {
 var (
 	cBrown  = color.RGBA{0x8b, 0x5e, 0x3c, 0xff}
 	cTomato = color.RGBA{0xff, 0x5a, 0x5f, 0xff}
-	cBlue   = color.RGBA{0x4d, 0xa3, 0xff, 0xff}
-	cGreen  = color.RGBA{0x2e, 0xc4, 0x8a, 0xff}
-	cInk    = color.RGBA{0x4a, 0x34, 0x45, 0xff}
+	cCoral   = color.RGBA{0xe0, 0x78, 0x56, 0xff}
+	cGreen  = color.RGBA{0x4c, 0xb0, 0x4a, 0xff}
+	cInk    = color.RGBA{0x45, 0x3b, 0x31, 0xff}
 )
 
 func (r *Renderer) drawHud(h Hud) {
@@ -59,7 +59,7 @@ func (r *Renderer) drawHud(h Hud) {
 	case 1:
 		col = cGreen
 	case 2:
-		col = cBlue
+		col = cCoral
 	case 3:
 		col = Palette[3]
 	case 4:
@@ -138,7 +138,7 @@ func (r *Renderer) icon(kind int, x, y float64, c color.RGBA) {
 		r.polyline(quadPts(x+3, y-8, x+5, y-11, x+3, y-14, 4), 1.8, mix(cOutline, cWhite, 0.4))
 	case 2: // water drop
 		r.drop(x, y, 9, cOutline)
-		r.drop(x, y, 7.2, cBlue)
+		r.drop(x, y, 7.2, cCoral)
 		r.ellipse(x-2.5, y+1.5, 1.6, 2.4, cWhite)
 	case 3: // stretch: a figure with arms up
 		r.ellipse(x, y-7, 3.4, 3.4, c)

@@ -12,7 +12,7 @@ import (
 	"os"
 )
 
-var version = "1.0.0"
+var version = "1.0.1"
 
 func main() {
 	gifOut := flag.String("export-gif", "", "export a scripted demo GIF")
@@ -59,14 +59,14 @@ func main() {
 }
 func composite(src *image.RGBA) *image.RGBA {
 	o := image.NewRGBA(src.Bounds())
-	draw.Draw(o, o.Bounds(), &image.Uniform{color.RGBA{246, 242, 255, 255}}, image.Point{}, draw.Src)
+	draw.Draw(o, o.Bounds(), &image.Uniform{color.RGBA{245, 241, 232, 255}}, image.Point{}, draw.Src)
 	draw.Draw(o, o.Bounds(), src, image.Point{}, draw.Over)
 	return o
 }
 func writeSheet(path string) error {
 	const w, h = 170, 250
 	img := image.NewRGBA(image.Rect(0, 0, w*4, h*2))
-	draw.Draw(img, img.Bounds(), &image.Uniform{color.RGBA{246, 242, 255, 255}}, image.Point{}, draw.Src)
+	draw.Draw(img, img.Bounds(), &image.Uniform{color.RGBA{245, 241, 232, 255}}, image.Point{}, draw.Src)
 	r := buddy.NewRenderer(1, 1)
 	for k := buddy.Kind(0); k < buddy.NumKinds; k++ {
 		m := buddy.NewModel(5, k, buddy.DefaultSettings())

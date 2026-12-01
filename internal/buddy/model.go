@@ -77,7 +77,7 @@ type Hud struct {
 type Scene struct {
 	Poses []Pose
 	Notes []Note
-	Glow  float64
+	Cheer float64
 	Col   int
 	Zs    float64
 	Hud   Hud
@@ -433,7 +433,7 @@ func (m *Model) Scene() Scene {
 	if m.cheer > 0 {
 		g = math.Min(1, m.cheer)
 	}
-	return Scene{Poses: []Pose{p}, Notes: m.notes, Glow: g, Col: int(e*3) % len(Palette), Hud: h, Zs: 0}
+	return Scene{Poses: []Pose{p}, Notes: m.notes, Cheer: g, Col: int(e*3) % len(Palette), Hud: h, Zs: 0}
 }
 
 // Drink acknowledges only the water reminder.
