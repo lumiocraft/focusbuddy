@@ -1,6 +1,6 @@
 # Lumio Focus Buddy
 
-[![CI](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lumiocraft/lumio-focusbuddy)](https://github.com/lumiocraft/lumio-focusbuddy/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lumiocraft/lumio-focusbuddy?color=555555)](https://github.com/lumiocraft/lumio-focusbuddy/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](LICENSE)
 
 A tiny companion for study sprints. A tomato timer, a happy break, a sip of water, a stretch. Eight hand-drawn buddies keep you company without turning your desktop into a dashboard.
 
