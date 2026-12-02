@@ -61,6 +61,7 @@ func main() {
 		check(run(*scale, *self))
 	}
 }
+
 // checkScale accepts 0 (use the saved size) or a value in 0.6 to 1.4.
 func checkScale(v float64) error {
 	if v != 0 && (v < 0.6 || v > 1.4) {
