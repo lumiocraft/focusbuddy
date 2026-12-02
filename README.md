@@ -1,6 +1,6 @@
 # Lumio Focus Buddy
 
-[![CI](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-focusbuddy/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lumiocraft/lumio-focusbuddy?color=555555)](https://github.com/lumiocraft/lumio-focusbuddy/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](LICENSE)
+[![CI](https://github.com/lumiocraft/focusbuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/focusbuddy/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lumiocraft/focusbuddy?color=555555)](https://github.com/lumiocraft/focusbuddy/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](LICENSE)
 
 A tiny companion for study sprints. A tomato timer, a happy break, a sip of water, a stretch. Eight hand-drawn buddies keep you company without turning your desktop into a dashboard.
 
@@ -8,7 +8,7 @@ A tiny companion for study sprints. A tomato timer, a happy break, a sip of wate
 
 ## Windows, portable and free
 
-Download the ZIP for your computer from **Releases**, extract it and run `lumio-focusbuddy.exe`. Choose `amd64` for most Windows PCs, or `arm64` for Windows on ARM. No installer, subscription, login or internet connection is needed.
+Download the ZIP for your computer from **Releases**, extract it and run `focusbuddy.exe`. Choose `amd64` for most Windows PCs, or `arm64` for Windows on ARM. No installer, subscription, login or internet connection is needed.
 
 The app is unsigned. Windows SmartScreen may warn about it. Only run software whose source and download you trust. Not listed in an app store.
 
@@ -45,7 +45,7 @@ Go 1.26.6+:
 ```sh
 go test ./...
 go vet ./...
-GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -H=windowsgui" -o lumio-focusbuddy.exe .
+GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -H=windowsgui" -o focusbuddy.exe .
 ```
 
 `./build.sh` or `./build.ps1` makes a portable release ZIP. The release workflow builds amd64 and arm64 ZIPs plus SHA256 checksums.
@@ -57,7 +57,7 @@ go run . --export-gif demo.gif
 go run . --export-sheet buddies.png
 ```
 
-`lumio-focusbuddy.exe --selftest` automatically opens a window, exercises timer transitions, a water acknowledgment and all buddy renders, then exits. Unit tests cover phase transitions, pause/reset, long breaks, skips, reminders and non-empty renders. CI runs vet, tests and the window selftest on `windows-latest`.
+`focusbuddy.exe --selftest` automatically opens a window, exercises timer transitions, a water acknowledgment and all buddy renders, then exits. Unit tests cover phase transitions, pause/reset, long breaks, skips, reminders and non-empty renders. CI runs vet, tests and the window selftest on `windows-latest`.
 
 **Testing limits:** cross-builds and scripted previews are not a substitute for a real user's PC. Multi-monitor scaling, fullscreen interactions, startup behavior, sleep, and notification policy still need manual Windows testing. No claim of measured CPU/RAM or clinical benefit.
 

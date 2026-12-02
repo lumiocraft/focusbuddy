@@ -3,7 +3,7 @@
 set -eu
 VERSION="${1:-1.0.1}"
 mkdir -p dist
-GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -H=windowsgui -X main.version=$VERSION" -o dist/lumio-focusbuddy.exe .
+GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -H=windowsgui -X main.version=$VERSION" -o dist/focusbuddy.exe .
 cp LICENSE NOTICE.md README.md dist/
-(cd dist && zip -q "LumioFocusBuddy-$VERSION-windows-amd64.zip" lumio-focusbuddy.exe LICENSE NOTICE.md README.md)
+(cd dist && zip -q "LumioFocusBuddy-$VERSION-windows-amd64.zip" focusbuddy.exe LICENSE NOTICE.md README.md)
 echo "built dist/LumioFocusBuddy-$VERSION-windows-amd64.zip"
