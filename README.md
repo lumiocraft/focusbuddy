@@ -68,3 +68,7 @@ Versions before this rename kept their settings in `%AppData%\Lumio\FocusBuddy` 
 ## License
 
 MIT. Code and art are original to this project. Dependencies: `golang.org/x/sys` and `golang.org/x/image`, BSD-style licenses, see [NOTICE](NOTICE.md). Nothing is copied from another desktop pet project. Contributions and bug reports are welcome.
+
+---
+
+Made by Lumiocraft - https://github.com/lumiocraft
