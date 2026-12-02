@@ -63,4 +63,4 @@ go run . --export-sheet buddies.png
 
 ## License
 
-MIT. Code and art are original to the Lumio toy collection. Dependencies: `golang.org/x/sys` and `golang.org/x/image`, BSD-style licenses, see [NOTICE](NOTICE.md). Nothing is copied from another desktop pet project. Contributions and bug reports are welcome.
+MIT. Code and art are original to this project. Dependencies: `golang.org/x/sys` and `golang.org/x/image`, BSD-style licenses, see [NOTICE](NOTICE.md). Nothing is copied from another desktop pet project. Contributions and bug reports are welcome.
