@@ -1,4 +1,4 @@
-// Lumio Focus Buddy: a tiny timer and friendly reminders, all local.
+// Focus Buddy: a tiny timer and friendly reminders, all local.
 package main
 
 import (
@@ -23,7 +23,7 @@ func main() {
 	flag.Parse()
 	switch {
 	case *ver:
-		fmt.Println("Lumio Focus Buddy", version)
+		fmt.Println("Focus Buddy", version)
 	case *sheet != "":
 		check(writeSheet(*sheet))
 	case *gifOut != "":

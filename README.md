@@ -1,4 +1,4 @@
-# Lumio Focus Buddy
+# Focus Buddy
 
 [![CI](https://github.com/lumiocraft/focusbuddy/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/focusbuddy/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lumiocraft/focusbuddy?color=555555)](https://github.com/lumiocraft/focusbuddy/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](LICENSE)
 

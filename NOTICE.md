@@ -1,4 +1,4 @@
-Lumio Focus Buddy
+Focus Buddy
 
 Original code and art: MIT, see LICENSE.
 

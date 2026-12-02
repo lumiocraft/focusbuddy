@@ -369,7 +369,7 @@ func Run(version string, scale float64, selftest bool) error {
 	if a.cfg.Lock {
 		ex |= wsExTransp
 	}
-	hwnd, _, e := pCreateWindowEx.Call(ex, uintptr(unsafe.Pointer(cls)), uintptr(unsafe.Pointer(u16("Lumio Focus Buddy"))), wsPopup,
+	hwnd, _, e := pCreateWindowEx.Call(ex, uintptr(unsafe.Pointer(cls)), uintptr(unsafe.Pointer(u16("Focus Buddy"))), wsPopup,
 		0, 0, uintptr(a.rend.W), uintptr(a.rend.H), 0, 0, inst, 0)
 	if hwnd == 0 {
 		return fmt.Errorf("CreateWindowEx: %w", e)
@@ -505,7 +505,7 @@ func (a *app) dragStep() {
 			a.saveConfig()
 		} else {
 			if msg := a.model.Click(); msg != "" {
-				a.balloon("Lumio Focus Buddy", msg, false)
+				a.balloon("Focus Buddy", msg, false)
 			}
 			a.saveConfig()
 		}
@@ -790,7 +790,7 @@ func (a *app) showMenu() {
 	add(menu, chk(!a.cfg.KeepInGame), idFullscreen, "Hide in full-screen games and videos")
 	add(menu, chk(a.cfg.Lock), idLock, "Click-through (buddy ignores the mouse)")
 	add(menu, chk(a.autorunOn()), idAutorun, "Start with Windows")
-	add(menu, mfString, idGitHub, "Lumio on GitHub")
+	add(menu, mfString, idGitHub, "Focus Buddy on GitHub")
 	add(menu, mfSeparator, 0, "")
 	add(menu, mfString, idQuit, "Quit")
 
@@ -886,7 +886,7 @@ func (a *app) rebuild() {
 func (a *app) trayData() notifyIconData {
 	nd := notifyIconData{Hwnd: a.hwnd, ID: 1, Flags: nifMessage | nifIcon | nifTip, CallbackMessage: trayMsg, Icon: a.icon}
 	nd.Size = uint32(unsafe.Sizeof(nd))
-	tip, _ := windows.UTF16FromString("Lumio Focus Buddy")
+	tip, _ := windows.UTF16FromString("Focus Buddy")
 	copy(nd.Tip[:], tip)
 	return nd
 }

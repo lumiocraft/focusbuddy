@@ -1,4 +1,4 @@
-// Package buddy holds the platform independent part of Lumio Focus Buddy:
+// Package buddy holds the platform independent part of Focus Buddy:
 // the pomodoro and reminder logic, the pet animation and the vector renderer.
 package buddy
 
