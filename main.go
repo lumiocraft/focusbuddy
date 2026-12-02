@@ -17,10 +17,14 @@ var version = "1.0.1"
 func main() {
 	gifOut := flag.String("export-gif", "", "export a scripted demo GIF")
 	sheet := flag.String("export-sheet", "", "export a PNG showing the buddies")
-	scale := flag.Float64("scale", 0, "size multiplier, 0.6 to 1.4")
+	scale := flag.Float64("scale", 0, "size multiplier, 0.6 to 1.4 (0 uses your saved size)")
 	self := flag.Bool("selftest", false, "automatic window and timer check")
 	ver := flag.Bool("version", false, "print version")
 	flag.Parse()
+	if err := checkScale(*scale); err != nil {
+		fmt.Fprintln(os.Stderr, "focusbuddy:", err)
+		os.Exit(2)
+	}
 	switch {
 	case *ver:
 		fmt.Println("Focus Buddy", version)
@@ -57,6 +61,14 @@ func main() {
 		check(run(*scale, *self))
 	}
 }
+// checkScale accepts 0 (use the saved size) or a value in 0.6 to 1.4.
+func checkScale(v float64) error {
+	if v != 0 && (v < 0.6 || v > 1.4) {
+		return fmt.Errorf("-scale must be between 0.6 and 1.4 (0 uses your saved size)")
+	}
+	return nil
+}
+
 func composite(src *image.RGBA) *image.RGBA {
 	o := image.NewRGBA(src.Bounds())
 	draw.Draw(o, o.Bounds(), &image.Uniform{color.RGBA{245, 241, 232, 255}}, image.Point{}, draw.Src)
