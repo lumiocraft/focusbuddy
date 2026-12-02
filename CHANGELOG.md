@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Settings folder, startup entry and internal names no longer carry the Lumio prefix. Existing settings and the startup entry are copied once on first start (never overwritten, old copy left in place).
+
 ## 1.0.1
 
 - Warm palette restyle: outlines, phones, note colors, HUD status colors and buddy fur tones now use cream, coral, leaf, amber and warm browns (no blue, violet or cyan hues). The timer's blue break color is now coral; the green is a warmer leaf.

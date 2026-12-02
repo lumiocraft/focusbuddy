@@ -28,7 +28,7 @@ The app is unsigned. Windows SmartScreen may warn about it. Only run software wh
 
 ## What saves, and what does not
 
-Appearance, settings, position, and today's completed-sprint/water/stretch counts save to `%AppData%\Lumio\FocusBuddy\config.json`. Daily counts roll over on the local calendar date. A timer itself is not saved: quitting or restarting returns to idle. While running, focus/break time and reminders do **not** advance through computer sleep. No backlog of catch-up alerts.
+Appearance, settings, position, and today's completed-sprint/water/stretch counts save to `%AppData%\FocusBuddy\config.json`. Daily counts roll over on the local calendar date. A timer itself is not saved: quitting or restarting returns to idle. While running, focus/break time and reminders do **not** advance through computer sleep. No backlog of catch-up alerts.
 
 The app only adds a Windows Run entry if you enable **Start with Windows**. To remove it, turn that option off before deleting the app. Delete the config folder to clear saved settings.
 
@@ -60,6 +60,10 @@ go run . --export-sheet buddies.png
 `focusbuddy.exe --selftest` automatically opens a window, exercises timer transitions, a water acknowledgment and all buddy renders, then exits. Unit tests cover phase transitions, pause/reset, long breaks, skips, reminders and non-empty renders. CI runs vet, tests and the window selftest on `windows-latest`.
 
 **Testing limits:** cross-builds and scripted previews are not a substitute for a real user's PC. Multi-monitor scaling, fullscreen interactions, startup behavior, sleep, and notification policy still need manual Windows testing. No claim of measured CPU/RAM or clinical benefit.
+
+## Upgrading from an older version
+
+Versions before this rename kept their settings in `%AppData%\Lumio\FocusBuddy` and a startup entry named `LumioFocusBuddy`. On first start the settings are copied to `%AppData%\FocusBuddy` and the startup entry is copied to `FocusBuddy`. Nothing is overwritten and the old settings folder is left in place, so you can delete it once you are happy.
 
 ## License
 
