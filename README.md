@@ -6,11 +6,14 @@ A tiny companion for study sprints. A tomato timer, a happy break, a sip of wate
 
 ![A scripted preview of Focus Buddy](assets/demo.gif)
 
-## Windows, portable and free
+## Start here on Windows
 
-Download the ZIP for your computer from **Releases**, extract it and run `focusbuddy.exe`. Choose `amd64` for most Windows PCs, or `arm64` for Windows on ARM. No installer, subscription, login or internet connection is needed.
+1. Open [Releases](https://github.com/lumiocraft/focusbuddy/releases/latest) and download `focusbuddy-1.0.2-windows-amd64.zip`. That is the build for most PCs; take `focusbuddy-1.0.2-windows-arm64.zip` only on Windows on ARM.
+2. Right-click the ZIP and choose **Extract All**, then keep the folder. There is nothing to install.
+3. Open the folder and double-click `focusbuddy.exe`. A buddy appears on the desktop, with a tray icon next to the clock.
+4. Click the buddy to start a 25-minute focus sprint. Right-click the buddy or the tray icon for timers, buddies, size and reminders.
 
-The app is unsigned. Windows SmartScreen may warn about it. Only run software whose source and download you trust. Not listed in an app store.
+No installer, subscription, login or internet connection is needed. The app is unsigned, so Windows SmartScreen may say "Windows protected your PC": choose **More info**, then **Run anyway**.
 
 ## How it works
 
